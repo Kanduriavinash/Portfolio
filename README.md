@@ -1,172 +1,62 @@
-# 🌐 Portfolio
+# 🌐 Personal Portfolio
 
-A responsive personal portfolio website built using **HTML and CSS** to showcase my profile, education, skills, and projects.
+A responsive personal portfolio website built with **HTML5 and CSS3** to present my profile, education, technical skills, projects, and contact information.
 
-🔗 **Live Portfolio:** https://kanduriavinash.github.io/Portfolio/
+<p>
+  <a href="https://kanduriavinash.github.io/Portfolio/"><img src="https://img.shields.io/badge/Live%20Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live portfolio"></a>
+  <a href="https://github.com/Kanduriavinash/Portfolio"><img src="https://img.shields.io/badge/Source%20Code-GitHub-181717?style=for-the-badge&logo=github" alt="Source code"></a>
+</p>
 
----
+## ✨ What you'll find
 
-## 📌 About the Project
+- **Home** — a concise introduction and overview
+- **About** — personal background and interests
+- **Education** — academic journey
+- **Skills** — visual presentation of technical skills
+- **Projects** — selected work and builds
+- **Contact** — ways to connect and collaborate
+- **More** — additional site guidance
 
-This portfolio website is designed to provide a simple and interactive way to learn about me, my technical skills, education, and interests.
+## 🎨 Design details
 
-The website focuses on:
+The site uses:
 
-* Clean and responsive UI
-* Interactive hover and transition effects
-* Structured navigation
-* Personal information and education
-* Technical skills visualization
-* Contact and collaboration section
+- Structured multi-section navigation
+- Responsive HTML and CSS layouts
+- Hover and transition effects
+- Box shadows and visual hierarchy
+- Background video and visual assets
+- Skill progress indicators
 
----
+## 🧰 Technology
 
-## ✨ Features
+| Technology | Use |
+| --- | --- |
+| HTML5 | Semantic page structure |
+| CSS3 | Layout, responsive styling, effects and transitions |
 
-### 🏠 Home
-
-Provides an overview of my profile and portfolio.
-
-### 👨‍💻 About
-
-Contains information about me and my interests.
-
-### 🎓 Education
-
-Displays my educational background from school to B.Tech.
-
-### 🛠️ Skills
-
-Showcases my technical skills using visual progress bars.
-
-### 📩 Contact
-
-Provides a way to connect and collaborate with me.
-
-### 📖 More
-
-Includes a user guide explaining how to navigate the portfolio.
-
----
-
-## 🎨 Design & UI
-
-The website includes several visual and interactive elements:
-
-* Hover effects
-* Smooth transitions
-* Hyperlinks
-* Box-shadow effects
-* Background video
-* Responsive layout
-* Skill progress bars
-* Navigation sections
-
----
-
-## 🧰 Technologies Used
-
-* **HTML5**
-* **CSS3**
-
----
-
-## 📂 Project Structure
-
-```text
-my-portfolio/
-│
-├── index.html
-├── about.html
-├── education.html
-├── skills.html
-├── contact.html
-├── more.html
-│
-├── css/
-│   └── style.css
-│
-├── images/
-│
-└── README.md
-```
-
-> The exact file structure may vary depending on the current version of the project.
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone the repository
+## 🚀 Run locally
 
 ```bash
-git clone https://github.com/Kanduriavinash/my-portfolio.git
+git clone https://github.com/Kanduriavinash/Portfolio.git
+cd Portfolio
 ```
 
-### 2. Open the project
-
-Navigate to the project directory:
-
-```bash
-cd my-portfolio
-```
-
-### 3. Run the website
-
-Open `index.html` in your browser.
-
----
+Open the main `index.html` file in a modern browser. This is a static website; no package installation or backend service is required for the basic local preview.
 
 ## 🌍 Deployment
 
-The portfolio is deployed using **GitHub Pages**.
+The public portfolio is hosted using GitHub Pages:
 
-🔗 **Live Website:**
-https://kanduriavinash.github.io/Portfolio/
-
----
-
-## 🎯 Purpose
-
-The goal of this project is to:
-
-* Build my first personal portfolio website
-* Practice HTML and CSS
-* Improve responsive web design skills
-* Showcase my academic and technical journey
-* Create an online presence for future opportunities
-
----
-
-## 📸 Preview
-
-A preview/reference of the project:
-
-https://github.com/user-attachments/assets/7bff0fba-cbe4-4495-b136-a4db463c5e6c
-
----
+**[https://kanduriavinash.github.io/Portfolio/](https://kanduriavinash.github.io/Portfolio/)**
 
 ## 👨‍💻 Author
 
-**Avinash K**
+**Kanduri Avinash**
 
-GitHub: https://github.com/Kanduriavinash
-LinkedIn: https://www.linkedin.com/in/kanduri-avinas-822970313/
-
----
-
-## ⭐ Support
-
-If you find this project useful or interesting, consider giving the repository a ⭐.
+- [GitHub](https://github.com/Kanduriavinash)
+- [LinkedIn](https://www.linkedin.com/in/kanduri-avinas-822970313/)
 
 ---
 
-### 🚀 Future Improvements
-
-* Add JavaScript-based interactions
-* Improve mobile responsiveness
-* Add project showcase section
-* Add dark/light mode
-* Add animations
-* Add downloadable resume
-* Connect the contact form to a backend service
+This project is part of my journey in frontend development and building a professional developer presence.
