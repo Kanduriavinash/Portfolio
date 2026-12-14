@@ -14,7 +14,6 @@
   <video autoplay loop muted playsinline class="back-vid">
     <source src="videos/galaxy.mp4" type="video/mp4">
   </video>
-  <div class="bg-overlay" aria-hidden="true"></div>
 
   <header>
     <nav>
@@ -32,84 +31,55 @@
   </header>
 
   <main class="projects-page">
-    <section class="projects-hero">
-      <span class="hero-kicker"><i class='bx bxl-github'></i> github.com/Kanduriavinash</span>
-      <h2>Things I've <span class="accent">Built</span></h2>
-      <p>Every public project from my GitHub, ranging from bigger AI and full-stack builds to hackathon prototypes, internship tasks, and small weekend tools.</p>
-
-      <div class="stats-strip" id="stats-strip" aria-label="Portfolio project summary">
-        <div class="stat-pill">
-          <strong id="stat-total">29</strong>
-          <span>GitHub Projects</span>
-        </div>
-        <div class="stat-pill">
-          <strong id="stat-featured">12</strong>
-          <span>Main Builds</span>
-        </div>
-        <div class="stat-pill">
-          <strong id="stat-live">14</strong>
-          <span>Live Demos</span>
-        </div>
-        <div class="stat-pill">
-          <strong id="stat-domains">7</strong>
-          <span>Categories</span>
-        </div>
-      </div>
+    <section class="projects-intro">
+      <p>All 29 public repositories from my GitHub: bigger AI and full-stack builds, hackathon prototypes, internship tasks, and smaller weekend tools.</p>
     </section>
 
     <section class="controls-bar" aria-label="Filter projects">
-      <div class="search-box">
-        <i class='bx bx-search' aria-hidden="true"></i>
-        <input
-          type="search"
-          id="project-search"
-          placeholder="Search by project name, stack, or idea (e.g. FastAPI, React, YOLO, Docker)..."
-          autocomplete="off"
-          aria-label="Search projects"
-        >
+      <div class="controls-top">
+        <div class="search-box">
+          <i class='bx bx-search' aria-hidden="true"></i>
+          <input
+            type="search"
+            id="project-search"
+            placeholder="Search projects or tech (FastAPI, React, YOLO, Docker)..."
+            autocomplete="off"
+            aria-label="Search projects"
+          >
+        </div>
+        <span id="results-count" class="results-count">Showing all 29 projects</span>
+        <button type="button" id="reset-filters" class="reset-btn" hidden>Reset</button>
       </div>
 
       <div class="filter-pills" id="filter-pills" role="group" aria-label="Filter by category"></div>
-
-      <div class="controls-meta">
-        <span id="results-count">Showing all projects</span>
-        <button type="button" id="reset-filters" class="reset-btn" hidden>Reset filters</button>
-      </div>
     </section>
 
     <div id="projects-root"></div>
 
     <div id="empty-state" class="empty-state" hidden>
-      <i class='bx bx-planet'></i>
-      <h3>No matching projects found</h3>
-      <p>Try another keyword or clear your category filter.</p>
+      <h3>Nothing matched that filter</h3>
+      <p>Try a different keyword or clear the filter to view all projects.</p>
       <button type="button" id="empty-reset-btn" class="action-btn btn-primary">Show All Projects</button>
     </div>
 
     <noscript>
       <div class="empty-state">
-        <h3>JavaScript is required for the interactive catalog</h3>
-        <p>Browse all repositories directly on GitHub.</p>
+        <h3>JavaScript is needed to load the project list here</h3>
+        <p>You can still view every repository directly on GitHub.</p>
         <a href="https://github.com/Kanduriavinash?tab=repositories" target="_blank" rel="noopener noreferrer" class="action-btn btn-primary">Open GitHub Repositories</a>
       </div>
     </noscript>
 
-    <section class="github-footer-cta">
-      <div class="cta-card">
-        <h3>Want to See More or Collaborate?</h3>
-        <p>Browse the source code on GitHub, grab my latest resume, or drop me a quick message.</p>
-        <div class="cta-actions">
-          <a href="https://github.com/Kanduriavinash?tab=repositories" target="_blank" rel="noopener noreferrer" class="action-btn btn-primary">
-            <i class='bx bxl-github'></i> All Repositories
-          </a>
-          <a href="assets/Avinash_Kanduri_Resume.pdf" target="_blank" rel="noopener noreferrer" class="action-btn btn-secondary">
-            <i class='bx bx-file'></i> Resume (PDF)
-          </a>
-          <a href="index4.html" class="action-btn btn-secondary">
-            <i class='bx bx-envelope'></i> Get in Touch
-          </a>
-        </div>
-      </div>
+    <section class="bottom-links">
+      <a href="https://github.com/Kanduriavinash?tab=repositories" target="_blank" rel="noopener noreferrer" class="action-btn btn-primary">
+        <i class='bx bxl-github'></i> All GitHub Repos
+      </a>
+      <a href="assets/Avinash_Kanduri_Resume.pdf" target="_blank" rel="noopener noreferrer" class="action-btn btn-secondary">
+        <i class='bx bx-file'></i> Resume (PDF)
+      </a>
+      <a href="index4.html" class="action-btn btn-secondary">
+        <i class='bx bx-envelope'></i> Contact Me
+      </a>
     </section>
   </main>
 

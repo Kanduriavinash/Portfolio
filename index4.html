@@ -15,7 +15,6 @@
   <video autoplay loop muted playsinline class="back-vid">
     <source src="videos/galaxy.mp4" type="video/mp4">
   </video>
-  <div class="bg-overlay" aria-hidden="true"></div>
 
   <header>
     <nav>
@@ -33,139 +32,80 @@
   </header>
 
   <main class="contact-page">
-    <section class="contact-hero">
-      <span class="hero-kicker"><i class='bx bx-paper-plane'></i> Open to Internships &amp; Collaborations</span>
-      <h2>Let's <span class="accent">Connect</span></h2>
-      <p>Have an internship role, project idea, hackathon team-up, or question about something I built? Reach out directly or send a quick message below.</p>
-    </section>
-
     <div id="sent-banner" class="sent-banner" role="status" hidden>
-      <div class="sent-banner-text">
-        <i class='bx bx-check-circle'></i>
-        <span>Thanks for reaching out! Your message was sent to my inbox.</span>
-      </div>
-      <button type="button" id="dismiss-banner" class="banner-close" aria-label="Dismiss message">
-        <i class='bx bx-x'></i>
-      </button>
+      <span><i class='bx bx-check-circle'></i> Message sent! I'll get back to you soon.</span>
+      <button type="button" id="dismiss-banner" class="banner-close" aria-label="Dismiss">&times;</button>
     </div>
 
-    <section class="contact-grid">
-      <div class="glass-card contact-info-card">
-        <h3>Direct Reach</h3>
-        <p class="card-lead">Prefer email, phone, or grabbing my resume? Everything you need is right here.</p>
+    <section class="contact" id="contact">
+      <div class="contact-text">
+        <h2>Let's work together</h2>
+        <p class="contact-note">
+          I'm a B.Tech CSE student at Amrita. Feel free to reach out for internships, project collabs, or hackathons.
+        </p>
 
-        <div class="info-list">
-          <div class="info-item">
-            <div class="info-icon"><i class='bx bx-envelope'></i></div>
-            <div class="info-body">
-              <span class="info-label">Email</span>
-              <div class="info-row">
-                <a href="mailto:kanduriavinashdj9666@gmail.com">kanduriavinashdj9666@gmail.com</a>
-                <button type="button" class="copy-btn" id="copy-email-btn" data-copy="kanduriavinashdj9666@gmail.com" aria-label="Copy email address">
-                  <i class='bx bx-copy'></i><span>Copy</span>
-                </button>
-              </div>
-            </div>
-          </div>
+        <ul class="contact-list">
+          <li>
+            <i class='bx bxl-gmail'></i>
+            <a href="mailto:kanduriavinashdj9666@gmail.com">kanduriavinashdj9666@gmail.com</a>
+            <button type="button" class="copy-btn" id="copy-email-btn" data-copy="kanduriavinashdj9666@gmail.com">Copy</button>
+          </li>
+          <li>
+            <i class='bx bx-phone-call'></i>
+            <a href="tel:+919121188200">+91 91211 88200</a>
+          </li>
+        </ul>
 
-          <div class="info-item">
-            <div class="info-icon"><i class='bx bx-phone-call'></i></div>
-            <div class="info-body">
-              <span class="info-label">Phone</span>
-              <a href="tel:+919121188200">+91 91211 88200</a>
-            </div>
-          </div>
-
-          <div class="info-item">
-            <div class="info-icon"><i class='bx bx-map'></i></div>
-            <div class="info-body">
-              <span class="info-label">University &amp; Availability</span>
-              <span class="info-text">B.Tech CSE, Amrita Vishwa Vidyapeetham &bull; Open to Remote &amp; India Tech Hubs</span>
-            </div>
-          </div>
+        <div class="resume-actions">
+          <a href="assets/Avinash_Kanduri_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-box">View Resume (PDF)</a>
+          <a href="assets/Avinash_Kanduri_Resume.pdf" download="Avinash_Kanduri_Resume.pdf" class="btn-box btn-outline">Download</a>
         </div>
 
-        <div class="resume-box">
-          <div class="resume-box-text">
-            <h4><i class='bx bx-file'></i> Resume</h4>
-            <p>One-page overview of my education, internships, and technical projects.</p>
-          </div>
-          <div class="resume-actions">
-            <a href="assets/Avinash_Kanduri_Resume.pdf" target="_blank" rel="noopener noreferrer" class="action-btn btn-primary">
-              <i class='bx bx-show'></i> View PDF
-            </a>
-            <a href="assets/Avinash_Kanduri_Resume.pdf" download="Avinash_Kanduri_Resume.pdf" class="action-btn btn-secondary">
-              <i class='bx bx-download'></i> Download
-            </a>
-          </div>
-        </div>
-
-        <div class="socials-block">
-          <span class="socials-label">Find me online</span>
-          <div class="contact-icons">
-            <a href="https://github.com/Kanduriavinash" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-              <i class='bx bxl-github'></i>
-            </a>
-            <a href="https://www.linkedin.com/in/kanduri-avinash-822970313/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
-              <i class='bx bxl-linkedin'></i>
-            </a>
-            <a href="https://x.com/kanduriavinash" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)">
-              <i class="fa-brands fa-x-twitter"></i>
-            </a>
-            <a href="https://www.instagram.com/kanduriavinash/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
-              <i class='bx bxl-instagram'></i>
-            </a>
-            <a href="https://www.facebook.com/kanduriavinash/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
-              <i class='bx bxl-facebook-circle'></i>
-            </a>
-            <a href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord">
-              <i class='bx bxl-discord-alt'></i>
-            </a>
-          </div>
+        <div class="contact-icons">
+          <a href="https://github.com/Kanduriavinash" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <i class='bx bxl-github'></i>
+          </a>
+          <a href="https://www.linkedin.com/in/kanduri-avinash-822970313/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <i class='bx bxl-linkedin'></i>
+          </a>
+          <a href="https://x.com/kanduriavinash" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="https://www.instagram.com/kanduriavinash/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <i class='bx bxl-instagram'></i>
+          </a>
+          <a href="https://www.facebook.com/kanduriavinash/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <i class='bx bxl-facebook-circle'></i>
+          </a>
+          <a href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord">
+            <i class='bx bxl-discord-alt'></i>
+          </a>
         </div>
       </div>
 
-      <div class="glass-card contact-form-card">
-        <h3>Send a Message</h3>
-        <p class="card-lead">Goes straight to my inbox. I usually reply within a day.</p>
-
+      <div class="contact-form">
+        <h3>Send a message</h3>
         <form id="contact-form" action="https://formsubmit.co/8a3a5048ad295312428cbc9aea647de4" method="POST">
           <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="_subject" value="New submission from your portfolio!">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_next" value="https://kanduriavinash.github.io/Portfolio/index4.html?sent=1">
 
-          <div class="field-row">
-            <div class="field-group">
-              <label for="contact-name">Your Name</label>
-              <input type="text" id="contact-name" name="name" placeholder="Your name" autocomplete="name" required>
-            </div>
-            <div class="field-group">
-              <label for="contact-email">Your Email</label>
-              <input type="email" id="contact-email" name="email" placeholder="you@example.com" autocomplete="email" required>
-            </div>
-          </div>
+          <input type="text" name="name" placeholder="Your Name" autocomplete="name" required>
+          <input type="email" name="email" placeholder="Your Email" autocomplete="email" required>
+          <input type="text" name="subject" placeholder="Subject">
+          <textarea name="message" rows="7" placeholder="Your Message" required></textarea>
 
-          <div class="field-group">
-            <label for="contact-subject">Subject</label>
-            <input type="text" id="contact-subject" name="subject" placeholder="Internship / Project collab / Quick hello">
-          </div>
-
-          <div class="field-group">
-            <label for="contact-message">Message</label>
-            <textarea id="contact-message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
-          </div>
-
-          <button type="submit" id="submit-btn" class="action-btn btn-primary submit-btn">
-            <i class='bx bx-send'></i><span>Send Message</span>
-          </button>
+          <button type="submit" id="submit-btn" class="send">Submit Message</button>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    &copy; 2026 Kanduri Avinash. All rights reserved.
+  <footer>
+    <div class="footer-bottom">
+      &copy; 2026 Kanduri Avinash. All rights reserved.
+    </div>
   </footer>
 
   <script>
@@ -194,11 +134,11 @@
           try {
             await navigator.clipboard.writeText(email);
             copyBtn.classList.add("is-copied");
-            copyBtn.innerHTML = "<i class='bx bx-check'></i><span>Copied!</span>";
+            copyBtn.textContent = "Copied!";
             setTimeout(() => {
               copyBtn.classList.remove("is-copied");
-              copyBtn.innerHTML = "<i class='bx bx-copy'></i><span>Copy</span>";
-            }, 2200);
+              copyBtn.textContent = "Copy";
+            }, 2000);
           } catch {
             window.location.href = "mailto:" + email;
           }
@@ -210,7 +150,7 @@
       if (form && submitBtn) {
         form.addEventListener("submit", () => {
           submitBtn.disabled = true;
-          submitBtn.innerHTML = "<i class='bx bx-loader-alt bx-spin'></i><span>Sending...</span>";
+          submitBtn.textContent = "Sending...";
         });
       }
     })();

@@ -31,7 +31,7 @@ nav {
 
 nav h1 {
   color: white;
-  font-size: 44px;
+  font-size: 38px;
   font-weight: 900;
   line-height: 1;
   white-space: nowrap;
@@ -44,17 +44,18 @@ nav h1 span {
 nav ul {
   list-style: none;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  flex-wrap: nowrap;
+  align-items: center;
 }
 
 nav a {
   color: white;
   text-decoration: none;
-  font-size: 19px;
+  font-size: 17px;
   font-weight: bold;
   transition: 0.2s;
-  padding: 6px 18px;
+  padding: 6px 12px;
+  white-space: nowrap;
 }
 
 nav a:hover,
@@ -71,7 +72,8 @@ nav a.active {
 
 .skills-intro {
   text-align: center;
-  margin-bottom: 36px;
+  margin-bottom: 32px;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.85);
 }
 
 .skills-intro h2 {
@@ -95,13 +97,14 @@ nav a.active {
 }
 
 .skill-card {
-  background: rgba(10, 22, 34, 0.65);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(74, 207, 238, 0.28);
+  background: rgba(74, 207, 238, 0.09);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(74, 207, 238, 0.25);
   border-radius: 18px;
-  padding: 26px 24px;
+  padding: 24px 22px;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.8);
 }
 
 .skill-card:hover {
@@ -167,7 +170,7 @@ nav a.active {
   box-shadow: 0 0 18px rgba(74, 207, 238, 0.65);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 820px) {
   nav {
     flex-direction: column;
     padding: 14px 12px;
@@ -175,6 +178,11 @@ nav a.active {
 
   nav h1 {
     font-size: 34px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   nav a {
