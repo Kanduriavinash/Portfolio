@@ -1,173 +1,192 @@
-
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'poppins',sans-serif;
-    color: white;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-.back-vid{
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: -1;
-}
-h1{
-    padding:10px;
-    margin:10px;
-    font-size: 50px;
-    line-height: 1;
-    text-align: center;
-}
-h1 span{
-    color:#4acfee;
-}
-nav{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0px 20px;
-  }
-  
-  nav ul{
-    list-style: none;
-    display: flex;
-  }
-  
-  nav a{
-    color: white;
-    text-decoration: none;
-    font-size: 20px;
-    font-weight: bold;
-    transition: 0.2s;
-    padding: 0px 20px;
-  }
-  
-  nav a:hover ,.active
-   {
-    color : #4acfee;
-    text-decoration: underline;
-  }
-
-.section{
-    display: flex;
-    flex-wrap: wrap;
-}
-.container1{
-    width: 600px;
-    height: 500px;
-    padding: 50px 90px;
-    margin-left:120px;
-}
-.heading{
-    text-align: center;
-    text-decoration: underline;
-    text-underline-offset: 10px;
-    text-decoration-thickness: 5px;
-    margin-bottom: 20px;
-}
-.bar{
-    font-size: 23px;
-}
-.Technical-bars .bar{
-    margin: 30px 0;
-
+body {
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
 }
 
-
-/* Styling the h2 tag by giving color, 
-letter spacing, font-size etc.*/
-.progress-bar-container h2 {
-    font-family: Arial, Helvetica, sans-serif;
-    color: #eee;
-    letter-spacing: 1px;
-    font-size: 20px;
+.back-vid {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
 }
 
-/* Styling the border and box
-effect of the progress bar*/
-.progress-bar {
-    width: 800px;
-    height: 7px;
-    margin-top: 10px;
-    border: 1px solid #4acfee;
-    border-radius: 5px;
-    box-shadow: 0 0 10px #4acfee;
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 32px;
+  gap: 16px;
 }
 
-/* Stylingthe background color of each 
-animation and border radius */
-.percentage {
-    display:block;
-    height: 100%;
-    background-color: #4acfee;
-    border-radius: 5px;
-    animation: progress 1500ms ease-in 1;
+nav h1 {
+  color: white;
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
 }
 
-/* Assigning width of each languages*/
-
-.java {
-    width: 70%;
+nav h1 span {
+  color: #4acfee;
 }
 
-.python {
-    width: 80%;
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
-.html {
-    width: 85%;
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: bold;
+  transition: 0.2s;
+  padding: 6px 18px;
 }
 
-.css {
-    width: 55%;
+nav a:hover,
+nav a.active {
+  color: #4acfee;
+  text-decoration: underline;
 }
 
-.javascript {
-    width: 10%;
+.skills-wrapper {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
 }
 
-/* Animating the progress bar by 
-initially starting from 0*/
-@keyframes progress {
-    from {
-        width: 0;
-    }
+.skills-intro {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.skills-intro h2 {
+  font-size: 32px;
+  color: #4acfee;
+  margin-bottom: 10px;
+}
+
+.skills-intro p {
+  color: #e4f4f9;
+  font-size: 17px;
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.skill-card {
+  background: rgba(10, 22, 34, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(74, 207, 238, 0.28);
+  border-radius: 18px;
+  padding: 26px 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(74, 207, 238, 0.75);
+  box-shadow: 0 0 22px rgba(74, 207, 238, 0.28);
+}
+
+.skill-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.skill-card-header i {
+  font-size: 28px;
+  color: #4acfee;
+}
+
+.skill-card-header h3 {
+  font-size: 21px;
+  color: white;
+}
+
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.chip-list span {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(74, 207, 238, 0.14);
+  border: 1px solid rgba(74, 207, 238, 0.35);
+  color: #e9faff;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.skills-cta {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 13px 30px;
+  border-radius: 999px;
+  background: #4acfee;
+  color: #0b1117;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid #4acfee;
+  transition: 0.25s ease;
+}
+
+.cta-btn:hover {
+  background: transparent;
+  color: white;
+  box-shadow: 0 0 18px rgba(74, 207, 238, 0.65);
 }
 
 @media (max-width: 768px) {
   nav {
     flex-direction: column;
-    padding: 10px;
+    padding: 14px 12px;
   }
-  nav ul {
-    flex-wrap: wrap;
-    justify-content: center;
-    padding: 0;
-    margin-top: 10px;
+
+  nav h1 {
+    font-size: 34px;
   }
+
   nav a {
     padding: 5px 10px;
-    font-size: 16px;
+    font-size: 15px;
   }
-  h1 {
-    font-size: 35px;
+
+  .skills-wrapper {
+    padding: 16px 16px 48px;
   }
-  .container1 {
-    width: 100%;
-    height: auto;
-    margin: 0;
-    padding: 20px;
-  }
-  .progress-bar {
-    width: 100%;
-    max-width: 100%;
-  }
-  .Technical-bars .bar {
-    margin: 20px 0;
+
+  .skills-intro h2 {
+    font-size: 26px;
   }
 }

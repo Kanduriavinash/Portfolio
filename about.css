@@ -9,37 +9,43 @@
   }
   body {
     margin: 0;
-    width: 100vw;
-    height: 100vh;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
 }  
 
   nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0px 20px;
+    padding: 20px 32px;
+    gap: 16px;
   }
   nav h1{
-    margin: 10px;
-    padding: 10px;
+    margin: 0;
+    padding: 0;
     color: white;
     line-height: 1;
-    font-size: 50px;
+    font-size: 44px;
     font-weight: 900;
+    white-space: nowrap;
   }
   
   nav ul{
     list-style: none;
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
   }
   
   nav a{
     color: white;
     text-decoration: none;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bold;
     transition: 0.2s;
-    padding: 0px 20px;
+    padding: 6px 14px;
   }
   
   nav a:hover ,.active
@@ -49,20 +55,22 @@
   }
   .about{
     display: grid;
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 48px;
+    max-width: 1120px;
+    margin: 28px auto 48px;
+    padding: 0 24px;
   }
   .hero-img{
-    margin: 50px;
-    width: 400px;
-    height: 400px;
-    background-color: none;
-    position:relative;
-    border-radius: 60%;
-    display: flex;
-    justify-content: center;
+    width: 340px;
+    height: 340px;
+    flex-shrink: 0;
+    position: relative;
+    border-radius: 50%;
     overflow: hidden;
-    box-shadow: 0 0 20px #4eddfd;
-    transition: 1s;
+    box-shadow: 0 0 22px #4eddfd;
+    transition: 0.6s;
   }
   
   .hero-img:hover{
@@ -70,40 +78,73 @@
   }
   
   .hero-img img{
-    position: absolute;
-    width: 85%;
-    mix-blend-mode: lighten;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
   }
 .about-text{
-    font-size: 30px;
+    font-size: 28px;
     font-weight: 600;
     color: white;
-    line-height:1.7;
-    margin: 0px 0px 0px;  
+    line-height: 1.5;
+    padding: 32px;
+    background: rgba(8, 22, 36, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(74, 207, 238, 0.28);
+    border-radius: 22px;
+}
+.about-text h3{
+    color: #4acfee;
+    margin-bottom: 14px;
 }
 .about-text p{
     color: aliceblue;
-    font-size: 25px;
-    line-height: 1.4;
-    margin-bottom: 4rem;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 1.2rem;
+}
+.about-text .about-sub{
+    font-size: 17px;
+    color: #d6f5fc;
+    margin-bottom: 2rem;
+}
+.about-actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
 }
 .know-more{
-    margin-top: 15px;
+    margin-top: 8px;
     display: inline-block;
     padding: 12px 28px;
     background: #4acfee;
+    border: 2px solid #4acfee;
     border-radius: 40px;
     font-size: 16px;
-    color: black;
-    letter-spacing:none;
-    font-weight: 600;
+    color: #0b1117;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
   }
   .know-more:hover{
     color: white;
-    box-shadow: 0 0 10px #4acfee;
+    background: transparent;
+    box-shadow: 0 0 14px #4acfee;
+  }
+  .know-more-outline{
+    background: transparent;
+    color: #4acfee;
+  }
+  .know-more-outline:hover{
+    background: #4acfee;
+    color: #0b1117;
   }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   body {
     height: auto;
     min-height: 100vh;
@@ -111,10 +152,10 @@
   }
   nav {
     flex-direction: column;
-    padding: 10px;
+    padding: 14px;
   }
   nav h1 {
-    font-size: 35px;
+    font-size: 34px;
     margin: 5px;
   }
   nav ul {
@@ -129,19 +170,22 @@
   .about {
     grid-template-columns: 1fr;
     text-align: center;
-    padding: 20px;
+    padding: 0 18px;
+    gap: 24px;
   }
   .hero-img {
-    width: 250px;
-    height: 250px;
-    margin: 20px auto;
+    width: 240px;
+    height: 240px;
+    margin: 10px auto 0;
   }
   .about-text {
-    font-size: 24px;
-    margin-top: 20px;
+    font-size: 22px;
+    padding: 24px;
+  }
+  .about-actions {
+    justify-content: center;
   }
   .about-text p {
-    font-size: 18px;
-    margin-bottom: 2rem;
+    font-size: 17px;
   }
 }
