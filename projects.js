@@ -12,76 +12,76 @@
   const TIERS = [
     {
       id: "featured",
-      title: "Featured Builds",
+      title: "Main Builds",
       icon: "bx-rocket",
-      subtitle: "Flagship AI, full-stack, browser-local, and desktop engineering projects."
+      subtitle: "The projects I spent the most time designing, debugging, and shipping."
     },
     {
       id: "apps",
-      title: "Web & Full-Stack Apps",
+      title: "Web & OOP Projects",
       icon: "bx-window-alt",
-      subtitle: "Interactive web applications, storefronts, trackers, and OOP builds."
+      subtitle: "Writing apps, team study trackers, storefront UI work, and early Java projects."
     },
     {
       id: "practice",
-      title: "Mini-Apps, Internships & Learning",
+      title: "Mini-Apps, Internships & Practice",
       icon: "bx-book-open",
-      subtitle: "SaiKet Systems & ShadowFox internship work, API demos, DSA practice, and early milestones."
+      subtitle: "SaiKet Systems & ShadowFox internship work, small JS utilities, DSA notes, and my first hackathon."
     }
   ];
 
   // Grounded strictly in public repositories under github.com/Kanduriavinash
   const PROJECTS = [
-    // --- Tier 1: Featured Builds (12) ---
+    // --- Tier 1: Main Builds (12) ---
     {
       title: "anything2anything (A2A)",
-      subtitle: "Zero-Upload Browser Tool Suite",
+      subtitle: "Browser-Local Tool Suite",
       tier: "featured",
       category: "Web & Tools",
       categories: ["Web & Tools"],
       year: "2026",
       description:
-        "551 free, browser-local tools across 12 categories (images, PDF, data, dev, audio/video, security, business & more) inside a Cyber Terminal Workbench UI — zero server uploads.",
+        "551 free utilities across 12 categories (images, PDFs, JSON/CSV, audio/video, dev tools, and more) in a terminal-style UI. Everything runs right inside your tab so nothing gets uploaded to any server.",
       tech: ["TypeScript", "React 19", "Vite 8", "Tailwind CSS"],
       repo: "https://github.com/Kanduriavinash/anything2anything",
       live: "https://anything2anything-eight.vercel.app/",
-      liveLabel: "Live Workbench"
+      liveLabel: "Open Workbench"
     },
     {
       title: "DevMind",
-      subtitle: "Agentic AI Self-Healing Engine",
+      subtitle: "Self-Healing AI Debugger",
       tier: "featured",
       category: "AI & Vision",
       categories: ["AI & Vision"],
       year: "2026",
       description:
-        "Autonomous software debugging and patch engine combining text analytics, Hybrid RAG (BM25 + dense cosine + RRF), ReAct loops, non-root Docker sandboxes, and a human review gate.",
+        "A Python debugging engine that tracks down bugs using BM25 + semantic search, writes candidate patches in a ReAct loop, tests them inside isolated non-root Docker containers, and waits for human approval before applying changes.",
       tech: ["Python 3.12", "Hybrid RAG", "ReAct", "Docker", "Streamlit"],
       repo: "https://github.com/Kanduriavinash/Devmind",
       note: "Local / Docker"
     },
     {
       title: "SmartPrint",
-      subtitle: "QR-to-Print Xerox Shop Automation",
+      subtitle: "QR-to-Print Xerox Shop App",
       tier: "featured",
       category: "Full-Stack",
       categories: ["Full-Stack"],
       year: "2026",
       description:
-        "Self-hosted print-shop workflow with zero customer login, multi-machine support, real Windows printer dispatch, UPI QR checkout, WebSocket owner dashboard, and auto-cleanup.",
+        "Made for local print shops so customers don't have to log in or send files on WhatsApp. They scan a shop QR, upload PDFs/photos/docs, pick print settings, and the owner gets a live chime with one-click Windows printer dispatch and UPI QR.",
       tech: ["Python 3.12", "FastAPI", "React 18", "WebSockets", "SQLite"],
       repo: "https://github.com/Kanduriavinash/SmartPrint",
-      note: "Self-hosted LAN"
+      note: "Runs on shop LAN"
     },
     {
       title: "UNWRITTEN",
-      subtitle: "Campus Connection Sanctuary PWA",
+      subtitle: "College Community PWA",
       tier: "featured",
       category: "Full-Stack",
       categories: ["Full-Stack"],
       year: "2026",
       description:
-        "Installable zero-app-store PWA for college students built with privacy-first campus gating, verified badges, real-time notifications, 9-set analytics dashboard, and a celestial UI.",
+        "A quiet, privacy-first college connection web app that installs straight from the browser like a mobile app. Features campus gating, verified badges, real-time notifications, and a 9-part campus insights dashboard.",
       tech: ["React 19", "TypeScript", "Vite 6", "Supabase", "PWA"],
       repo: "https://github.com/Kanduriavinash/UNWRITTEN",
       live: "https://unwritten-campus.vercel.app",
@@ -89,26 +89,26 @@
     },
     {
       title: "Assistive Vision Platform (AVP)",
-      subtitle: "Multimodal Edge-AI Navigator",
+      subtitle: "Offline Navigation Aid",
       tier: "featured",
       category: "AI & Vision",
       categories: ["AI & Vision"],
       year: "2026",
       description:
-        "Local-first navigation assistant for visually impaired users fusing YOLOv8 object detection, Depth Anything V2 monocular depth, OCR, BLIP VQA, and spoken alerts with mobile camera streaming.",
+        "An offline-first navigation helper for visually impaired users. Combines YOLOv8 obstacle detection, Depth Anything V2 distance estimation, scene OCR, and BLIP Q&A locally with spoken audio cues and mobile camera streaming.",
       tech: ["Python", "YOLOv8", "Depth Anything V2", "OCR", "BLIP"],
       repo: "https://github.com/Kanduriavinash/Assistive-vision-model",
       note: "Local Edge-AI"
     },
     {
       title: "WorkHive",
-      subtitle: "Job Portal & Recruitment System",
+      subtitle: "Full-Stack Job Portal",
       tier: "featured",
       category: "Full-Stack",
       categories: ["Full-Stack"],
       year: "2026",
       description:
-        "Role-based full-stack recruitment platform connecting job seekers and recruiters with candidate profiles, resume uploads, job applications, Docker deployment, and an Android app wrapper.",
+        "A job portal built with Spring Boot and Thymeleaf with separate flows for job seekers and recruiters: profiles, resume uploads, job search, applicant review, Docker setup, and an Android APK wrapper.",
       tech: ["Java 21", "Spring Boot", "Spring Security", "JPA", "Thymeleaf", "MySQL"],
       repo: "https://github.com/Kanduriavinash/workhive",
       live: "https://workhive1.onrender.com/",
@@ -118,26 +118,26 @@
     },
     {
       title: "NyayaOS",
-      subtitle: "Agentic LegalTech MCP Platform",
+      subtitle: "Hackathon LegalTech MCP Build",
       tier: "featured",
       category: "AI & Vision",
       categories: ["AI & Vision", "Hackathons"],
       year: "2026",
       description:
-        "Hackathon build orchestrating citizens, lawyers, judges, registries, and admins through 5 role portals and 8 specialized NitroStack Model Context Protocol (MCP) servers.",
+        "Hackathon build connecting citizens, lawyers, judges, court registries, and admins across 5 portals powered by 8 NitroStack MCP servers to coordinate case files and hearings.",
       tech: ["Next.js 15", "TypeScript", "MCP / NitroStack", "Prisma", "SQLite"],
       repo: "https://github.com/Kanduriavinash/NyayaOS",
-      note: "Hackathon"
+      note: "Hackathon build"
     },
     {
       title: "PeerShare (Peer2Peer)",
-      subtitle: "Browser-to-Browser File Transfer",
+      subtitle: "Direct Browser File Sharing",
       tier: "featured",
       category: "Web & Tools",
       categories: ["Web & Tools"],
       year: "2026",
       description:
-        "Direct WebRTC mesh file sharing for up to 5 members using temporary room codes, lightweight signaling, and SHA-256 integrity checks — no central file storage.",
+        "Share files directly between up to 5 browsers using a temporary room code, WebRTC data channels, and SHA-256 verification. The server only introduces peers; files never touch central storage.",
       tech: ["React", "TypeScript", "WebRTC", "Node.js", "Vite"],
       repo: "https://github.com/Kanduriavinash/Peer2Peer",
       live: "https://kanduriavinash.github.io/Peer2Peer/",
@@ -145,28 +145,28 @@
     },
     {
       title: "PhantomAI",
-      subtitle: "Gesture-Controlled AI Camouflage",
+      subtitle: "Gesture-Controlled Camouflage",
       tier: "featured",
       category: "AI & Vision",
       categories: ["AI & Vision"],
       year: "2026",
       stars: 1,
       description:
-        "Real-time webcam computer vision app using body segmentation and hand landmark tracking to switch between Normal, Camouflage, Ghost, and Freeze effects with PiP comparison.",
+        "A real-time webcam computer vision project where hand gestures switch between Normal, Camouflage, Ghost, and Freeze invisibility effects using MediaPipe hand tracking and human segmentation.",
       tech: ["Python 3.12", "OpenCV", "MediaPipe"],
       repo: "https://github.com/Kanduriavinash/PhantomAI",
       note: "Webcam app"
     },
     {
       title: "MyBrowser",
-      subtitle: "Custom Desktop Browser (v1.1.0)",
+      subtitle: "Custom Electron Browser (v1.1.0)",
       tier: "featured",
       category: "Desktop",
       categories: ["Desktop"],
       year: "2026",
       stars: 1,
       description:
-        "Fast, privacy-focused Windows desktop browser built with Electron featuring an ad blocker, Dark/Sepia/Light Reader Mode, Find in Page, downloads handling, and custom New Tab.",
+        "Built my own Windows desktop browser with Electron just to see how browsers work under the hood. Comes with an ad blocker, Dark/Sepia/Light reader mode, find-in-page, downloads manager, and custom new tab.",
       tech: ["Electron", "JavaScript", "HTML", "CSS"],
       repo: "https://github.com/Kanduriavinash/mybrowser",
       live: "https://github.com/Kanduriavinash/mybrowser/releases/latest",
@@ -174,13 +174,13 @@
     },
     {
       title: "Retail Inventory System (RIMS)",
-      subtitle: "Warehouse & Order DBMS Project",
+      subtitle: "DBMS Warehouse & Store App",
       tier: "featured",
       category: "Full-Stack",
       categories: ["Full-Stack"],
       year: "2026",
       description:
-        "Flask + SQLAlchemy retail and inventory management platform covering products, categories, multi-warehouse stock allocation, carts, orders, deliveries, auth, and CSRF protection.",
+        "My Flask + SQLAlchemy DBMS project for managing products, categories, multi-warehouse stock levels, carts, orders, and delivery transfers with role-based logins and CSRF protection.",
       tech: ["Python", "Flask", "SQLAlchemy", "PostgreSQL", "SQLite"],
       repo: "https://github.com/Kanduriavinash/dbms-project-",
       note: "Self-hosted"
@@ -194,37 +194,37 @@
       year: "2026",
       stars: 1,
       description:
-        "Digital cricket scoring app for local matches and tournaments with toss simulation, wicket tracking, full scorecards, timelines, auto-save resume, match history, and print/PDF export.",
+        "Built for scoring gully, school, and local matches ball-by-ball without paper. Includes toss simulation, wicket prompts, full scorecards, auto-save in browser storage, match history, and printable reports.",
       tech: ["JavaScript", "HTML5", "CSS3", "LocalStorage"],
       repo: "https://github.com/Kanduriavinash/cricket-scorer-pro",
       live: "https://kanduriavinash.github.io/cricket-scorer-pro/",
       liveLabel: "Live Demo"
     },
 
-    // --- Tier 2: Web & Full-Stack Apps (4) ---
+    // --- Tier 2: Web & OOP Projects (4) ---
     {
       title: "Chronicle",
-      subtitle: "Personal Story-Writing Platform",
+      subtitle: "Distraction-Free Writing Studio",
       tier: "apps",
       category: "Full-Stack",
       categories: ["Full-Stack"],
       year: "2026",
       stars: 1,
       description:
-        "Distraction-free writing studio with rich-text editing, searchable story library, writing analytics & heatmaps, streaks, goals, prompts, ambient soundscapes, themes, and export.",
+        "A personal story-writing web app with a rich-text editor, searchable library, writing streaks and heatmaps, prompts, ambient sounds, theme toggle, and data export.",
       tech: ["Node.js", "Express", "JavaScript", "HTML5", "CSS3"],
       repo: "https://github.com/Kanduriavinash/chronicle",
-      note: "Local server"
+      note: "Runs locally"
     },
     {
       title: "Grinding Till We Get a Job",
-      subtitle: "Group Upskilling Dashboard",
+      subtitle: "5-Friend Study & DSA Tracker",
       tier: "apps",
       category: "Web & Tools",
       categories: ["Web & Tools"],
       year: "2026",
       description:
-        "Static collaborative dashboard for a 5-member study group tracking 228 DSA problems, weekly projects, and parallel upskilling tracks with Light/Dark mode and GitHub sync.",
+        "Shared static dashboard built for my 5-member study group to track 228 DSA problems, weekly project builds, and upskilling progress together with Light/Dark mode and GitHub sync.",
       tech: ["TypeScript", "React", "Vite", "CSS"],
       repo: "https://github.com/Kanduriavinash/griding-till-we-get-a-job",
       live: "https://kanduriavinash.github.io/griding-till-we-get-a-job/",
@@ -232,14 +232,14 @@
     },
     {
       title: "QuickCart",
-      subtitle: "E-Commerce Storefront",
+      subtitle: "E-Commerce Frontend Store",
       tier: "apps",
       category: "Web & Tools",
       categories: ["Web & Tools"],
       year: "2025",
       stars: 1,
       description:
-        "Responsive frontend e-commerce site featuring an animated landing experience, multi-category product catalog (smartphones, TVs, watches, footwear, laptops), search, cart, and checkout.",
+        "One of my earlier big web projects: a responsive storefront with an animated landing screen, large product catalog (phones, TVs, watches, shoes, laptops), search, cart, and checkout pages.",
       tech: ["HTML5", "CSS3", "JavaScript"],
       repo: "https://github.com/Kanduriavinash/QuickCart",
       live: "https://kanduriavinash.github.io/QuickCart/",
@@ -247,39 +247,39 @@
     },
     {
       title: "Java Job Search Platform",
-      subtitle: "OOP Domain Architecture",
+      subtitle: "Console Java OOP Project",
       tier: "apps",
       category: "Full-Stack",
       categories: ["Full-Stack"],
       year: "2025",
       description:
-        "Console-oriented recruitment platform modeling core entities — authentication, job seekers, employers, job postings, skills, and applications — using Java object-oriented design.",
+        "My early Java OOP console project modeling user auth, job seekers, employers, job postings, skills, and applications before I later rebuilt the idea as WorkHive.",
       tech: ["Java", "OOP"],
       repo: "https://github.com/Kanduriavinash/JAVA-Project"
     },
 
-    // --- Tier 3: Mini-Apps, Internships & Learning (13) ---
+    // --- Tier 3: Mini-Apps, Internships & Practice (13) ---
     {
       title: "SaiKet Internship Projects",
-      subtitle: "Software Dev Internship Index",
+      subtitle: "Internship Project Index",
       tier: "practice",
       category: "Mini-Apps",
       categories: ["Mini-Apps"],
       year: "2026",
       description:
-        "Index repository showcasing all 5 web-development projects completed during my SaiKet Systems software development internship.",
+        "Index repo linking all 5 frontend web apps I built during my software development internship at SaiKet Systems.",
       tech: ["HTML", "CSS", "JavaScript"],
       repo: "https://github.com/Kanduriavinash/Saiket-Internship-Projects"
     },
     {
       title: "Loan EMI Calculator",
-      subtitle: "Financial Utility",
+      subtitle: "Monthly EMI Estimator",
       tier: "practice",
       category: "Mini-Apps",
       categories: ["Mini-Apps"],
       year: "2025",
       description:
-        "Lightweight calculator estimating monthly EMI from loan principal (INR), annual interest rate, and tenure with validation and theme switching.",
+        "Calculates monthly EMI from loan amount (INR), interest rate, and tenure with input checks and theme switching.",
       tech: ["HTML", "CSS", "JavaScript"],
       repo: "https://github.com/Kanduriavinash/LOAN-EMI-Calculator",
       live: "https://kanduriavinash.github.io/LOAN-EMI-Calculator/",
@@ -287,13 +287,13 @@
     },
     {
       title: "Weather App",
-      subtitle: "OpenWeatherMap Integration",
+      subtitle: "City Weather Lookup",
       tier: "practice",
       category: "Mini-Apps",
       categories: ["Mini-Apps"],
       year: "2026",
       description:
-        "City-based weather lookup app fetching current temperature in Celsius and weather descriptions from the OpenWeatherMap API.",
+        "Search any city to pull current Celsius temperature and weather conditions live from the OpenWeatherMap API.",
       tech: ["JavaScript", "REST API", "HTML", "CSS"],
       repo: "https://github.com/Kanduriavinash/Weather_api",
       live: "https://kanduriavinash.github.io/Weather_api/",
@@ -301,13 +301,13 @@
     },
     {
       title: "Simple Blog App",
-      subtitle: "LocalStorage Publishing Tool",
+      subtitle: "Browser-Stored Notes & Posts",
       tier: "practice",
       category: "Mini-Apps",
       categories: ["Mini-Apps"],
       year: "2026",
       description:
-        "Browser-only blog tool for creating, reading, and deleting posts persisted automatically in localStorage.",
+        "Minimal client-side blog app to write, read, and delete posts saved automatically in localStorage.",
       tech: ["HTML", "CSS", "JavaScript", "LocalStorage"],
       repo: "https://github.com/Kanduriavinash/blog_app",
       live: "https://kanduriavinash.github.io/blog_app/",
@@ -315,13 +315,13 @@
     },
     {
       title: "Simple Contact Book",
-      subtitle: "Client-Side Contact Manager",
+      subtitle: "Browser Contact Manager",
       tier: "practice",
       category: "Mini-Apps",
       categories: ["Mini-Apps"],
       year: "2026",
       description:
-        "Web contact manager supporting validated entries (name, phone, email), instant filtering by name, and entry removal.",
+        "Add contacts with name, phone, and email validation, search/filter by name, and delete entries on the spot.",
       tech: ["HTML", "CSS", "JavaScript"],
       repo: "https://github.com/Kanduriavinash/Contact-book",
       live: "https://kanduriavinash.github.io/Contact-book/",
@@ -329,13 +329,13 @@
     },
     {
       title: "Joke Generator",
-      subtitle: "JokeAPI Web App",
+      subtitle: "JokeAPI Mini-App",
       tier: "practice",
       category: "Mini-Apps",
       categories: ["Mini-Apps"],
       year: "2026",
       description:
-        "Fetches single-line and two-part random jokes from JokeAPI with dark-mode toggle and fallback error handling.",
+        "Pulls random single-line and two-part jokes from JokeAPI with a dark-mode switch and fallback error handling.",
       tech: ["JavaScript", "JokeAPI", "HTML", "CSS"],
       repo: "https://github.com/Kanduriavinash/joke_api",
       live: "https://kanduriavinash.github.io/joke_api/",
@@ -343,13 +343,13 @@
     },
     {
       title: "Number Guessing Game",
-      subtitle: "Interactive Browser Game",
+      subtitle: "1-100 Browser Game",
       tier: "practice",
       category: "Mini-Apps",
       categories: ["Mini-Apps"],
       year: "2026",
       description:
-        "Guess a random number between 1 and 100 with Too High / Too Low hints, attempt tracking, and quick game restart.",
+        "Guess a random number from 1 to 100 with Too High / Too Low hints, attempt counter, and instant reset.",
       tech: ["HTML", "CSS", "JavaScript"],
       repo: "https://github.com/Kanduriavinash/Number-guessing-game",
       live: "https://kanduriavinash.github.io/Number-guessing-game/",
@@ -357,13 +357,13 @@
     },
     {
       title: "LeetCode & CodeChef Solutions",
-      subtitle: "Ongoing DSA Archive",
+      subtitle: "DSA Practice Repo",
       tier: "practice",
       category: "DSA & Practice",
       categories: ["DSA & Practice"],
       year: "2026",
       description:
-        "Growing collection of solved LeetCode and CodeChef challenges written in Python and Java to sharpen algorithms and complexity analysis.",
+        "My running collection of LeetCode and CodeChef problem solutions in Python and Java while practicing algorithms.",
       tech: ["Python", "Java", "DSA"],
       repo: "https://github.com/Kanduriavinash/Leetcode-solutions"
     },
@@ -375,19 +375,19 @@
       categories: ["AI & Vision"],
       year: "2025",
       description:
-        "Machine learning internship tasks including Boston House Price Prediction covering EDA, preprocessing, model training, and evaluation.",
+        "Notebooks from my 4-week ShadowFox AIML internship, including Boston House Price Prediction with EDA and regression evaluation.",
       tech: ["Python", "Jupyter", "scikit-learn", "pandas"],
       repo: "https://github.com/Kanduriavinash/ShadowFox"
     },
     {
       title: "ACM 30-Day Challenge",
-      subtitle: "Data & ML Learning Journal",
+      subtitle: "Data & ML Practice Journal",
       tier: "practice",
       category: "DSA & Practice",
       categories: ["DSA & Practice"],
       year: "2025",
       description:
-        "Cycle-wise Jupyter notebooks documenting hands-on practice across data cleaning (Clean Data Champions) and ML model evaluation.",
+        "Cycle-wise Jupyter notebooks from the ACM 30-day challenge covering data cleaning and ML model evaluation.",
       tech: ["Python", "Jupyter Notebook", "ML"],
       repo: "https://github.com/Kanduriavinash/ACM-30day-Challenge-Avinash"
     },
@@ -399,31 +399,31 @@
       categories: ["DSA & Practice"],
       year: "2026",
       description:
-        "DreamTeam Phase II notes covering Linux shell navigation, file permissions, grep/sort/uniq, Base64/ROT13 decoding, and networking basics.",
+        "Notes from solving OverTheWire Bandit levels: Linux permissions, hidden files, grep/sort/uniq, Base64/ROT13, and basic networking.",
       tech: ["Linux", "CLI", "Bandit"],
       repo: "https://github.com/Kanduriavinash/dreamteam-phase-II"
     },
     {
       title: "DreamTeam Tasks",
-      subtitle: "Team Progress Repository",
+      subtitle: "Team Progress Log",
       tier: "practice",
       category: "DSA & Practice",
       categories: ["DSA & Practice"],
       year: "2025",
       description:
-        "Structured task-update log recording objectives, implementation notes, and status across DreamTeam milestones.",
+        "Lightweight log where we recorded task updates and progress notes across DreamTeam phases.",
       tech: ["Documentation", "Git"],
       repo: "https://github.com/Kanduriavinash/dreamteam-tasks"
     },
     {
       title: "Varanasi — 1st Hackathon",
-      subtitle: "First Hackathon Milestone",
+      subtitle: "Where Hackathons Started",
       tier: "practice",
       category: "Hackathons",
       categories: ["Hackathons"],
       year: "2026",
       description:
-        "Repository marking my very first hackathon participation — an early milestone on the path to building larger hackathon platforms like NyayaOS.",
+        "My very first hackathon repository — kept as a milestone marking where I started before building bigger hackathon apps like NyayaOS.",
       tech: ["Hackathon"],
       repo: "https://github.com/Kanduriavinash/Varanasi"
     }
@@ -441,7 +441,6 @@
   const emptyStateEl = document.getElementById("empty-state");
   const emptyResetBtnEl = document.getElementById("empty-reset-btn");
 
-  // Populate accurate top stats
   document.getElementById("stat-total").textContent = PROJECTS.length;
   document.getElementById("stat-featured").textContent = PROJECTS.filter(p => p.tier === "featured").length;
   document.getElementById("stat-live").textContent = PROJECTS.filter(p => Boolean(p.live)).length;
